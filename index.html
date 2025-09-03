@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XentroMall</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f8f8;
+    }
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: url("https://www.xentromalls.com/wp-content/uploads/2020/02/xentro.jpg") center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2em;
+      font-weight: bold;
+    }
+    .content {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .mall-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to XentroMall</h1>
+    <p>Your Community Mall for Everyone</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#locations">Mall Locations</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    Experience Shopping, Dining, and Fun!
+  </section>
+
+  <div class="content" id="about">
+    <h2>About XentroMall</h2>
+    <p>
+      XentroMall, developed by XRC Mall Developer Inc., provides inclusive and community-centered shopping spaces across the Philippines. 
+      Our mission is to bring people together through convenient, modern, and accessible malls where families and communities thrive.
+    </p>
+  </div>
+
+  <div class="content" id="locations">
+    <h2>Our Locations</h2>
+    <div class="mall-list">
+      <div class="card">XentroMall Antipolo</div>
+      <div class="card">XentroMall Lemery</div>
+      <div class="card">XentroMall Vigan</div>
+      <div class="card">XentroMall Santiago</div>
+      <div class="card">XentroMall Calapan</div>
+      <div class="card">XentroMall Malolos</div>
+    </div>
+  </div>
+
+  <div class="content" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@xentromalls.com</p>
+    <p>Facebook: <a href="https://www.facebook.com/xentromalls/" target="_blank">facebook.com/xentromalls</a></p>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 XentroMall. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
